@@ -1,26 +1,31 @@
 {
   "id": "glauth",
-  "recipe": "glauth-v1",
-  "version": "2.5.5.1",
+  "recipe": "glauth-v2",
+  "version": "2.5.5.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-glauth#readme",
   "official": "https://glauth.github.io/",
-  "platforms": ["x86_64", "aarch64"],
-  "category": ["Utilities"],
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
   "languages": {
     "en-us": {
       "name": "GLAuth",
       "auth": "GLAuth contributors",
       "descript": "Serve a lightweight LDAP directory from a local configuration file.",
       "important": "LDAP listens on NAS loopback port 19561. Read the instance password from the app data directory.",
-      "release_note": "Initial TOS package for GLAuth 2.5.5."
+      "release_note": "Explicitly disable LDAPS for the default local LDAP configuration."
     },
     "zh-cn": {
       "name": "GLAuth",
       "auth": "GLAuth 贡献者",
       "descript": "从本地配置文件提供轻量 LDAP 目录服务。",
       "important": "LDAP 仅监听 NAS 回环端口 19561。从应用数据目录读取实例初始密码。",
-      "release_note": "GLAuth 2.5.5 的首个 TOS 安装包。"
+      "release_note": "为默认本地 LDAP 配置显式禁用 LDAPS，修复启动问题。"
     }
   }
 }
